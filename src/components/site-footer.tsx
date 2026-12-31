@@ -69,10 +69,10 @@ export function SiteFooter() {
             </p>
             <div className="mt-6 flex gap-3">
               <a
-                href="https://www.instagram.com/dripcyclex/"
+                href="https://www.instagram.com/dripcyclex.in?fqnt=aHo3eTdoM2JiY2Nw"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Instagram @dripcyclex"
+                aria-label="Instagram @dripcyclex.in"
                 className="grid h-10 w-10 place-items-center border border-white/15 bg-white/5 text-zinc-300 transition-colors hover:border-white hover:bg-white hover:text-black"
               >
                 <Instagram className="h-4 w-4" />

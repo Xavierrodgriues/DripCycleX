@@ -18,7 +18,7 @@ export const SITE_CONFIG = {
   defaultImage: `${SITE_URL}/og-cover.jpg`,
   logoUrl: `${SITE_URL}/dripcyclex-logo.jpg`,
   social: {
-    instagram: "https://www.instagram.com/dripcyclex/",
+    instagram: "https://www.instagram.com/dripcyclex.in?fqnt=aHo3eTdoM2JiY2Nw",
     facebook: "https://www.facebook.com/share/19esVa7ybj/",
   },
   contact: {

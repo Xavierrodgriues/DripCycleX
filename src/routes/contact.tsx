@@ -257,12 +257,12 @@ function ContactPage() {
                     Instagram Handle
                   </h4>
                   <a
-                    href="https://www.instagram.com/dripcyclex/"
+                    href="https://www.instagram.com/dripcyclex.in?fqnt=aHo3eTdoM2JiY2Nw"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm font-semibold hover:underline block mt-0.5 text-zinc-200"
                   >
-                    @dripcyclex
+                    @dripcyclex.in
                   </a>
                   <p className="text-[11px] text-zinc-500 mt-1">Official releases & drop notifications</p>
                 </div>
